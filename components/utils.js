@@ -2,7 +2,7 @@ export const MONTH_IMAGES = {
   0: "https://images.unsplash.com/photo-1547756536-cde3673fa2e5?w=800&q=80", // Jan - snowy winter
   1: "https://images.unsplash.com/photo-1482192596544-9eb780fc7f66?w=800&q=80", // Feb - cold winter
   2: "https://images.unsplash.com/photo-1458966480358-a0ac42de0a7a?w=800&q=80", // Mar - spring blossoms
-  3: "https://images.unsplash.com/photo-1465101162946-4377e57745c3?w=800&q=80", // Apr - flowers bloom
+  3: "https://images.pexels.com/photos/414612/pexels-photo-414612.jpeg?w=800&q=80", // April – spring blossoms 🌸 // Apr - flowers bloom
   4: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800&q=80", // May - greenery
   5: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80", // Jun - beach/summer
   6: "https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=800&q=80", // Jul - hot sunny
