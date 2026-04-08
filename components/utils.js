@@ -1,16 +1,16 @@
 export const MONTH_IMAGES = {
-  0: "https://images.unsplash.com/photo-1547756536-cde3673fa2e5?w=800&q=80", // Jan - snowy winter
-  1: "https://images.unsplash.com/photo-1482192596544-9eb780fc7f66?w=800&q=80", // Feb - cold winter
-  2: "https://images.unsplash.com/photo-1458966480358-a0ac42de0a7a?w=800&q=80", // Mar - spring blossoms
-  3: "https://images.pexels.com/photos/414612/pexels-photo-414612.jpeg?w=800&q=80", // April – spring blossoms 🌸 // Apr - flowers bloom
-  4: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800&q=80", // May - greenery
-  5: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80", // Jun - beach/summer
-  6: "https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=800&q=80", // Jul - hot sunny
-  7: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80", // Aug - sunset/monsoon vibes
-  8: "https://images.unsplash.com/photo-1476041800959-2f6bb412c8ce?w=800&q=80", // Sep - autumn start
-  9: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&q=80", // Oct - fall leaves
-  10: "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=800&q=80", // Nov - foggy / pre-winter
-  11: "https://images.unsplash.com/photo-1483921020237-2ff51e8e4b22?w=800&q=80", // Dec - snowy winter
+  0: "/0.jpg", 
+  1: "/1.jpg", 
+  2: "/2.jpg", 
+  3: "/3.jpg",  
+  4: "/4.jpg", 
+  5: "/5.jpg", 
+  6: "/6.jpg", 
+  7: "/7.jpg", 
+  8: "/8.jpg", 
+  9: "/9.jpg", 
+  10: "/10.jpg", 
+  11: "/11.jpg", 
 };
 
 export const MONTH_NAMES = [
